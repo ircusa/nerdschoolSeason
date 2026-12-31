@@ -5,3 +5,4 @@ Practice checklist
 - Read the checklist after merging.
 - Inspect incoming changes before integrating.
 - Review the pull request diff and checks before merging.
+- Check the base repository and branch before opening a pull request.
